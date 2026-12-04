@@ -33,7 +33,7 @@
 <br/>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&random=false&width=800&lines=%3E+Desarrollo+software+de+escritorio+que+resuelve+problemas+reales_;%3E+I+build+desktop+software+that+solves+real+problems_;%3E+Java+%7C+C%23+.NET%2FWPF+%7C+JavaScript+%7C+SQLite_;%3E+Ingenieria+de+Software+y+Sistemas+-+UNAJ_" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&random=false&width=800&lines=%3E+Datos%2C+IA+y+software+para+mineria_;%3E+Data%2C+AI+and+software+for+mining_;%3E+Power+BI+%7C+Python+%7C+dbt+%7C+SQL+%7C+YOLO_;%3E+Ingenieria+de+Software+y+Sistemas+-+UNAJ_" alt="Typing SVG"/>
 </div>
 
 <br/>
@@ -45,9 +45,9 @@
 <tr>
 <td width="60%" valign="middle">
 
-**🇪🇸** Egresado de Ingeniería de Software y Sistemas (UNAJ, 2026), enfocado en construir **software de escritorio real para empresas**: sistemas de gestión de obra, inventarios y control administrativo, de punta a punta — desde la base de datos hasta la interfaz de usuario. Recién terminé mis prácticas pre-profesionales desarrollando **ObraTrack**, un sistema de control de costos de obra por partidas para una constructora vial, y ahora busco mi primer rol como desarrollador.
+**🇪🇸** Egresado de Ingeniería de Software y Sistemas (UNAJ, 2026), enfocado en **datos, inteligencia artificial y software para minería**: pipelines ETL con datos abiertos del sector, tableros de control operacional en Power BI y visión artificial para la seguridad minera. En mis prácticas pre-profesionales desarrollé **ObraTrack**, un sistema de control de costos de obra por partidas. Busco prácticas profesionales o mi primer rol en TI o análisis de datos en minería.
 
-**🇬🇧** Recent Software & Systems Engineering graduate (UNAJ, 2026) focused on building **real desktop software for companies**: construction management, inventory and administrative control systems, end-to-end — from database to UI. I just wrapped my pre-professional internship building **ObraTrack**, a construction cost-control system for a road-construction company, and I'm now looking for my first role as a developer.
+**🇬🇧** Recent Software & Systems Engineering graduate (UNAJ, 2026) focused on **data, AI and software for mining**: ETL pipelines with open mining data, operational control dashboards in Power BI and computer vision for mine safety. During my pre-professional internship I built **ObraTrack**, a construction cost-control system. I'm looking for a professional internship or my first IT / data role in mining.
 
 </td>
 <td width="40%" align="center">
@@ -61,8 +61,10 @@
 root@devchristphantom:~$ cat status.log
 [✓] role       : Ingeniero de Software y Sistemas — Egresado UNAJ 2026 / Graduate
 [✓] shipped    : ObraTrack (Java · Swing/FlatLaf · SQLite) — en producción / in production
+[✓] data       : Power BI (DAX, TMDL) · dbt + DuckDB · pandera · Prefect
+[✓] ai         : YOLO (EPP) · RAG con normas SSO · Claude API
 [~] learning   : .NET / WPF (MVVM) desktop apps
-[✓] looking for: primer empleo como desarrollador de software / first developer role
+[✓] looking for: prácticas profesionales / primer empleo en TI y datos para minería
 [✓] available  : inmediato / immediate
 [i] contact    : linkedin ~ email ~ whatsapp (ver arriba / see above)
 
@@ -82,36 +84,54 @@ root@devchristphantom:~$ _
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ [ObraTrack](https://github.com/DevChristPhantom/OBRATRACK)
-Sistema de escritorio para el control de costos de obra por partidas: importa presupuestos desde Excel, registra movimientos de almacén, compara ejecutado vs. presupuestado y genera reportes con dashboard en tiempo real. Desarrollado para una constructora vial en producción.
+### ⛏️ [Mina Andina · Power BI](https://github.com/DevChristPhantom/mina-andina-powerbi)
+Centro de control operacional de una mina de cobre (datos simulados): limpieza de 90 mil ciclos de acarreo, 58 medidas DAX (disponibilidad, utilización, MTBF/MTTR, Pareto, cumplimiento de plan, índices de seguridad), RLS y análisis predictivo con telemetría. Proyecto PBIP/TMDL con Best Practice Analyzer en GitHub Actions.
 
-`Java 17` `Swing/FlatLaf` `SQLite` `Apache POI` `PDFBox`
+`Power BI` `DAX` `Power Query` `TMDL` `GitHub Actions`
 
 </td>
 <td width="50%" valign="top">
 
-### ⛏️ [Sistema de Inventario UNAP](https://github.com/DevChristPhantom/SistemaInvetarioUnap)
-Sistema de gestión de inventario desarrollado para la Escuela Profesional de Ingeniería de Minas de la Universidad Nacional del Altiplano.
+### 📈 [Observatorio Minero del Perú](https://github.com/DevChristPhantom/observatorio-minero)
+Pipeline ETL con datos abiertos del MINEM y el BCRP: producción por unidad minera, precios, empleo y accidentes. Contratos de datos, modelo en capas con 28 pruebas y actualización mensual automática.
 
-`C#` `.NET`
+`Python` `pandera` `dbt` `DuckDB` `Prefect` `Streamlit`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [E-commerce CyS Solutions](https://github.com/DevChristPhantom/Pagina-Ecommerce-CyS-solutions)
-Página web de venta de audífonos con pasarela de pagos integrada.
+### 🦺 [Minería Segura IA](https://github.com/DevChristPhantom/mineria-segura-ia)
+Detección de EPP con YOLO por zona de trabajo y asistente RAG que cita los artículos del DS 024-2016-EM y la Ley 29783. Dashboard de incidentes.
 
-`JavaScript` `HTML/CSS` `Payment Gateway`
+`Python` `YOLO` `RAG` `Claude API` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎮 [Game Dev Crew](https://github.com/DevChristPhantom/game-dev-crew-)
-Espacio de práctica orientado a desarrollo profesional de apps móviles y videojuegos, aplicando métricas de programación y buenas prácticas de orquestación.
+### 🏗️ [ObraTrack](https://github.com/DevChristPhantom/OBRATRACK)
+Sistema de escritorio para el control de costos de obra por partidas: importa presupuestos desde Excel, registra movimientos de almacén, compara ejecutado vs. presupuestado y genera reportes. Desarrollado en mis prácticas pre-profesionales.
 
-`Mobile` `Game Dev`
+`Java 17` `Swing/FlatLaf` `SQLite` `Apache POI` `PDFBox`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌄 [Peru Wonders Tours](https://github.com/DevChristPhantom/peruwonderstours)
+Sitio web de una agencia de turismo de Puno, en producción: panel de administración, PostgreSQL, 3 idiomas y servidor Linux con Docker.
+
+`TypeScript` `Next.js` `PostgreSQL` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [Sistema de Inventario UNAP](https://github.com/DevChristPhantom/SistemaInvetarioUnap)
+Sistema de gestión de inventario para la Escuela Profesional de Ingeniería de Minas de la Universidad Nacional del Altiplano.
+
+`C#` `.NET`
 
 </td>
 </tr>
@@ -130,6 +150,13 @@ Espacio de práctica orientado a desarrollo profesional de apps móviles y video
 ![C#](https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=39FF14)
 ![.NET](https://img.shields.io/badge/.NET-000000?style=for-the-badge&logo=dotnet&logoColor=39FF14)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=39FF14)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=39FF14)
+<br/>
+![Power BI](https://img.shields.io/badge/Power%20BI-000000?style=for-the-badge&logo=powerbi&logoColor=39FF14)
+![dbt](https://img.shields.io/badge/dbt-000000?style=for-the-badge&logo=dbt&logoColor=39FF14)
+![DuckDB](https://img.shields.io/badge/DuckDB-000000?style=for-the-badge&logo=duckdb&logoColor=39FF14)
+![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=39FF14)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=39FF14)
 <br/>
 ![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=39FF14)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=39FF14)
