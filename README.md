@@ -2,6 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0D1117&height=220&section=header&text=%3E%20Christian%20Atamari_&fontSize=44&fontColor=39FF14&animation=fadeIn&fontAlignY=38&desc=root%40devchristphantom%3A~%23%20whoami%20%3E%3E%20Ingeniero%20de%20Software%20%26%20Sistemas%20%28Egresado%29&descAlignY=62&descSize=15&descColor=00FF41&fontAlign=50" width="100%"/>
 
+<a href="https://devchristphantom.github.io/PortafoliodevChristPhantom/">
+  <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=githubpages&logoColor=39FF14&labelColor=0D1117" alt="Portafolio de Christian Atamari"/>
+</a>
 <a href="https://www.linkedin.com/in/christian-wilber-atamari-hancco-883b2132b">
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=0D1117"/>
 </a>
@@ -205,6 +208,9 @@ Sistema de gestión de inventario para la Escuela Profesional de Ingeniería de 
 
 <img src="https://user-images.githubusercontent.com/74038190/212749168-86d6c7ab-98da-409b-998f-c5b74721badd.gif" width="220"/>
 
+<a href="https://devchristphantom.github.io/PortafoliodevChristPhantom/">
+  <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=githubpages&logoColor=39FF14&labelColor=0D1117" alt="Portafolio de Christian Atamari"/>
+</a>
 <a href="https://www.linkedin.com/in/christian-wilber-atamari-hancco-883b2132b">
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=0D1117"/>
 </a>
